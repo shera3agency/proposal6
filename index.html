@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عرض سعر الخدمات التسويقية المتكاملة - shera3 agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --sea-blue: #001a2c;
+            --turquoise: #00ced1;
+            --accent-glow: rgba(0, 206, 209, 0.3);
+        }
+        
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(180deg, var(--sea-blue) 0%, #00363a 50%, var(--sea-blue) 100%);
+            background-attachment: fixed;
+            color: #ffffff;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .glass-card {
+            background: rgba(0, 0, 0, 0.45);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 206, 209, 0.15);
+            border-radius: 1.5rem;
+            transition: all 0.4s ease;
+        }
+
+        .glass-card:hover {
+            border-color: var(--turquoise);
+            box-shadow: 0 0 25px rgba(0, 206, 209, 0.25);
+            transform: translateY(-2px);
+        }
+
+        /* Highlighted Pricing Section Container */
+        .premium-pricing-container {
+            background: linear-gradient(135deg, rgba(0, 26, 44, 0.8) 0%, rgba(0, 77, 77, 0.9) 100%);
+            border: 2px solid var(--turquoise);
+            box-shadow: 0 0 40px var(--accent-glow);
+            border-radius: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .premium-pricing-container::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(0, 206, 209, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        /* Reveal on Scroll Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Floating Glowing Watermark Shera3 */
+        .floating-watermark {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 80px;
+            height: 80px;
+            z-index: 9999;
+            cursor: pointer;
+            animation: floating 3s ease-in-out infinite, glowing 2s ease-in-out infinite alternate;
+            border: 2px solid var(--turquoise);
+            border-radius: 12px;
+            object-fit: cover;
+            background: #fff;
+        }
+
+        @keyframes floating {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        @keyframes glowing {
+            from { box-shadow: 0 0 5px var(--turquoise); }
+            to { box-shadow: 0 0 25px var(--turquoise); }
+        }
+
+        /* Subtle Header Logo Animation */
+        .logo-square-header {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 3px solid var(--turquoise);
+            animation: subtle-scale 4s ease-in-out infinite;
+        }
+
+        @keyframes subtle-scale {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.04); }
+        }
+
+        .section-title {
+            color: var(--turquoise);
+            border-right: 5px solid var(--turquoise);
+            padding-right: 15px;
+            margin-bottom: 2rem;
+        }
+
+        .btn-whatsapp {
+            background: #25d366;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-whatsapp:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+        }
+
+        .list-item {
+            opacity: 0;
+            transform: translateX(15px);
+            transition: 0.4s ease-out;
+        }
+
+        .reveal.active .list-item {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .delay-1 { transition-delay: 0.1s; }
+        .delay-2 { transition-delay: 0.2s; }
+        .delay-3 { transition-delay: 0.3s; }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Watermark (Shera3 Agency) -->
+    <a href="https://shera3agency.com/" target="_blank">
+        <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Shera3 Logo" class="floating-watermark">
+    </a>
+
+    <!-- Header Section -->
+    <header class="container mx-auto px-4 py-16 text-center">
+        <div class="reveal">
+            <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Logo" class="logo-square-header mx-auto mb-6">
+            <h1 class="text-3xl md:text-5xl font-black mb-4 text-white leading-tight">عرض سعر الخدمات التسويقية المتكاملة</h1>
+            <p class="text-lg md:text-2xl text-turquoise font-semibold tracking-wide">(SEO + إدارة منصات التواصل الاجتماعي + إدارة الحملات الإعلانية الممولة)</p>
+            <div class="mt-4 inline-block bg-black/40 backdrop-blur-md px-6 py-2 rounded-full border border-turquoise/30">
+                <span class="text-sm">شريككم الاستراتيجي للنمو الرقمي المستدام</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="container mx-auto px-4 pb-32 space-y-16">
+        
+        <!-- Executive Introduction -->
+        <section class="reveal glass-card p-8 md:p-10 border-r-8 border-turquoise">
+            <h2 class="text-2xl font-black section-title">مقدمة</h2>
+            <div class="space-y-4 text-lg leading-relaxed opacity-95 font-light">
+                <p>تحية طيبة وبعد،</p>
+                <p>يسعدنا أن نقدم لكم هذا العرض المتكامل لإدارة وتنمية الحضور الرقمي لعلامتكم التجارية، والذي تم تصميمه خصيصًا لتحقيق نمو مستدام في المبيعات، وتعزيز الظهور الرقمي، وزيادة الحصة السوقية، من خلال الدمج بين تحسين محركات البحث (SEO)، وإدارة المحتوى عبر منصات التواصل الاجتماعي، وإدارة الحملات الإعلانية الممولة وفق أفضل الممارسات العالمية.</p>
+                <p>إن نجاح التجارة الإلكترونية اليوم لم يعد يعتمد على إطلاق حملات إعلانية فقط، بل أصبح يعتمد على بناء منظومة تسويقية متكاملة تعمل على جذب العملاء، وتحويلهم إلى مشترين، ثم إعادة استهدافهم وزيادة معدل الشراء لديهم، مع تحسين مستمر لتجربة المستخدم ورفع العائد على الاستثمار (ROI).</p>
+                <p>ولهذا تم إعداد هذا العرض ليكون بمثابة شراكة استراتيجية تهدف إلى تحقيق نمو حقيقي وقابل للقياس.</p>
+            </div>
+        </section>
+
+        <!-- Collaboration Objectives -->
+        <section class="reveal glass-card p-8 md:p-10">
+            <h2 class="text-2xl font-black section-title">أهداف التعاون</h2>
+            <p class="text-base mb-6 opacity-80">تشمل الأهداف الرئيسية لهذه الشراكة ما يلي:</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl border border-white/5 list-item delay-1">
+                    <span class="text-turquoise text-xl">✓</span>
+                    <span>زيادة المبيعات الشهرية.</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl border border-white/5 list-item delay-2">
+                    <span class="text-turquoise text-xl">✓</span>
+                    <span>رفع معدل التحويل داخل المتجر الإلكتروني.</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl border border-white/5 list-item delay-3">
+                    <span class="text-turquoise text-xl">✓</span>
+                    <span>تحسين ظهور الموقع في نتائج البحث العضوية.</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl border border-white/5 list-item delay-1">
+                    <span class="text-turquoise text-xl">✓</span>
+                    <span>زيادة عدد الكلمات المفتاحية المتصدرة.</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl border border-white/5 list-item delay-2">
+                    <span class="text-turquoise text-xl">✓</span>
+                    <span>بناء حضور احترافي ومستدام على منصات التواصل الاجتماعي.</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl border border-white/5 list-item delay-3">
+                    <span class="text-turquoise text-xl">✓</span>
+                    <span>تعزيز الهوية البصرية والعلامة التجارية.</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl border border-white/5 list-item delay-1">
+                    <span class="text-turquoise text-xl">✓</span>
+                    <span>خفض تكلفة اكتساب العميل (Customer Acquisition Cost).</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl border border-white/5 list-item delay-2">
+                    <span class="text-turquoise text-xl">✓</span>
+                    <span>تحسين العائد على الإنفاق الإعلاني (ROAS).</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl border border-white/5 list-item delay-3">
+                    <span class="text-turquoise text-xl">✓</span>
+                    <span>رفع متوسط قيمة الطلب.</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl border border-white/5 list-item delay-1">
+                    <span class="text-turquoise text-xl">✓</span>
+                    <span>زيادة نسبة العملاء العائدين للشراء.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEO Chapter -->
+        <section class="reveal space-y-6">
+            <h2 class="text-3xl font-black section-title">أولاً: تحسين محركات البحث (SEO)</h2>
+            <p class="text-lg opacity-90 font-light mb-6">تتم إدارة المشروع وفق خطة احترافية تشمل جميع جوانب تحسين محركات البحث.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">دراسة وتحليل المشروع</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                        <li>دراسة النشاط التجاري.</li>
+                        <li>تحليل السوق.</li>
+                        <li>تحليل المنافسين.</li>
+                        <li>تحليل سلوك العملاء.</li>
+                        <li>تحديد الفرص السوقية.</li>
+                        <li>دراسة رحلة العميل.</li>
+                        <li>تحليل المنتجات والخدمات.</li>
+                        <li>تحليل نقاط القوة والضعف.</li>
+                    </ul>
+                </div>
+                <!-- Card 2 -->
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">البحث عن الكلمات المفتاحية</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                        <li>استخراج الكلمات الرئيسية.</li>
+                        <li>الكلمات التجارية.</li>
+                        <li>الكلمات الشرائية.</li>
+                        <li>الكلمات المعلوماتية.</li>
+                        <li>الكلمات الطويلة.</li>
+                        <li>الكلمات المحلية.</li>
+                        <li>كلمات المنافسين.</li>
+                        <li>تصنيف الكلمات حسب مراحل الشراء.</li>
+                        <li>توزيع الكلمات على صفحات الموقع.</li>
+                    </ul>
+                </div>
+                <!-- Card 3 -->
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">التحسين الداخلي للموقع (On Page SEO)</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                        <li>تحسين عناوين الصفحات.</li>
+                        <li>كتابة Meta Title.</li>
+                        <li>كتابة Meta Description.</li>
+                        <li>تحسين H1 - H6.</li>
+                        <li>تحسين بنية الصفحات.</li>
+                        <li>تحسين الروابط الداخلية.</li>
+                        <li>تحسين URL Structure.</li>
+                        <li>تحسين الصور وإضافة Alt Text.</li>
+                        <li>تحسين سرعة الصفحات و Core Web Vitals.</li>
+                        <li>تحسين تجربة المستخدم والتوافق مع الجوال.</li>
+                        <li>تحسين معدل الزحف.</li>
+                    </ul>
+                </div>
+                <!-- Card 4 -->
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">تحسين المحتوى</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                        <li>كتابة المحتوى وفق معايير SEO.</li>
+                        <li>إعادة كتابة الصفحات الحالية.</li>
+                        <li>تحسين صفحات التصنيفات والمنتجات.</li>
+                        <li>إنشاء صفحات Landing Pages.</li>
+                        <li>كتابة المقالات و FAQ.</li>
+                        <li>تحسين المحتوى القديم وربطه داخليًا.</li>
+                    </ul>
+                </div>
+                <!-- Card 5 -->
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">التحسين التقني (Technical SEO)</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                        <li>مراجعة الأكواد وتحسين سرعة الموقع.</li>
+                        <li>تحسين ملفات Sitemap و Robots.txt.</li>
+                        <li>معالجة أخطاء الزحف والصفحات المكررة/غير المفهرسة.</li>
+                        <li>تحسين البيانات المنظمة Schema و Canonical.</li>
+                        <li>تحسين Pagination وإصلاح الروابط المكسورة.</li>
+                    </ul>
+                </div>
+                <!-- Card 6 -->
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">بناء الروابط والتقارير</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside mb-4">
+                        <li class="font-bold text-white list-none mb-1">Off Page SEO:</li>
+                        <li>بناء روابط خارجية عالية الجودة و تحسين Authority.</li>
+                        <li>إنشاء Citations ومتابعة Backlinks وإزالة الضار منها.</li>
+                        <li class="font-bold text-white list-none mt-2 mb-1">التقارير الشهرية:</li>
+                        <li>الكلمات المتصدرة، ترتيب الموقع، الزيارات العضوية، فرص النمو، وتوصيات خطة الشهر التالي.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Media Management Section -->
+        <section class="reveal space-y-6">
+            <h2 class="text-3xl font-black section-title">ثانياً: إدارة منصات التواصل الاجتماعي</h2>
+            <p class="text-lg opacity-90 font-light mb-6">يتم إدارة الحسابات بصورة احترافية لبناء علامة تجارية قوية وتحويل المتابعين إلى عملاء.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Block 1 -->
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">إعداد الاستراتيجية وبناء المجتمع</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                        <li>دراسة الهوية وتحليل المنافسين.</li>
+                        <li>تحديد شخصية العلامة التجارية وأسلوب التواصل.</li>
+                        <li>بناء خطة المحتوى وتحديد الفئات المستهدفة.</li>
+                        <li>زيادة التفاعل ورفع معدل المشاركة.</li>
+                        <li>تحسين ولاء العملاء وبناء الثقة وإدارة السمعة.</li>
+                    </ul>
+                </div>
+                <!-- Block 2 (Edited: No fixed counts for posts/reels/stories) -->
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">صناعة المحتوى والخطة الشهرية</h3>
+                    <div class="space-y-4">
+                        <ul class="space-y-1 text-sm opacity-80 list-disc list-inside">
+                            <li>كتابة المحتوى التسويقي، الكابشن، وصياغة عبارات الـ CTA بدقة.</li>
+                            <li>تصميم المنشورات، القصص (Stories)، الكاروسيل الإبداعي والهوية البصرية المتكاملة للمنصات.</li>
+                        </ul>
+                        <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                            <span class="block text-xs text-turquoise mb-2 font-bold">الخطة الشهرية التفصيلية:</span>
+                            <div class="text-xs space-y-2 opacity-90 leading-relaxed">
+                                <p>• منشورات احترافية متوافقة مع الهوية البصرية للمشروع.</p>
+                                <p>• قصص (Stories) تفاعلية تضمن استمرار الحضور والنشاط اليومي.</p>
+                                <p>• فيديوهات قصيرة (Reels) ومحتوى مرئي مبتكر للوصول الأوسع.</p>
+                                <p>• تقويم محتوى شهري شامل ومنظم لتخطيط واعتماد النشر المسبق.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Block 3 -->
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">إدارة الحسابات والتقارير</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                        <li>نشر وجدولة المحتوى ومتابعة التفاعل.</li>
+                        <li>تحليل الأداء وإدارة سمعة العلامة التجارية.</li>
+                        <li>التقارير الشهرية تشمل: الوصول، الانطباعات، التفاعل، نمو المتابعين، أفضل المنشورات، وتوصيات التطوير المستمر.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Paid Ads Section -->
+        <section class="reveal space-y-6">
+            <h2 class="text-3xl font-black section-title">ثالثاً: إدارة الحملات الإعلانية الممولة</h2>
+            <p class="text-lg opacity-90 font-light mb-4">تشمل الإدارة الكاملة للحملات الإعلانية عبر المنصات التالية:</p>
+            <div class="flex flex-wrap gap-3 mb-6">
+                <span class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl text-sm font-semibold">Google Ads</span>
+                <span class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl text-sm font-semibold">Meta Ads</span>
+                <span class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl text-sm font-semibold">TikTok Ads</span>
+                <span class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl text-sm font-semibold">Snapchat Ads</span>
+                <span class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl text-sm font-semibold">LinkedIn Ads (عند الحاجة)</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">إعداد الحسابات وتتبع التحويل</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                        <li>ربط وتأكيد Pixel و Conversion API.</li>
+                        <li>إعداد Google Tag Manager و Google Analytics 4.</li>
+                        <li>تفعيل Google Merchant Center و Search Console.</li>
+                        <li>تتبع دقيق للتحويلات والأحداث الخاصة بالمتجر.</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">إعداد الحملات الاستراتيجية</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                        <li>حملات المبيعات والبحث وحملات الأداء الأقصى (Performance Max).</li>
+                        <li>حملات إعادة الاستهداف، الوعي، التفاعل، الفيديو، الكتالوج، والرسائل.</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">تحسين الأداء المستمر</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                        <li>اختبار مستمر للإعلانات، الجماهير، الميزانيات، صفحات الهبوط، والعناوين.</li>
+                        <li>التركيز على تحسين معدلات العائد الإعلاني (ROAS)، CPA، CTR، ومعدلات التحويل (Conversion Rate).</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6">
+                    <h3 class="text-lg font-bold mb-4 text-turquoise">إعادة الاستهداف الذكية والتقارير</h3>
+                    <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                        <li>إعادة استهداف: زوار الموقع، مشاهدي الفيديو، المضيفين للسلة، المبتدئين بالدفع، والعملاء السابقين.</li>
+                        <li>بناء جماهير مشابهة (Lookalike Audience).</li>
+                        <li>التقارير تتضمن تحليلات شاملة للمبيعات، الإيرادات، ROAS، CPA، CPC، وخطط التحسين.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Meetings & KPIs & Client Commitments -->
+        <section class="reveal grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass-card p-6">
+                <h3 class="text-xl font-bold mb-4 text-turquoise">📅 اجتماعات المتابعة</h3>
+                <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                    <li>اجتماع تخطيط شهري.</li>
+                    <li>اجتماع مراجعة الأداء.</li>
+                    <li>متابعة أسبوعية.</li>
+                    <li>تقارير دورية.</li>
+                    <li>اجتماعات طارئة عند الحاجة.</li>
+                </ul>
+            </div>
+
+            <div class="glass-card p-6">
+                <h3 class="text-xl font-bold mb-4 text-turquoise">🎯 مؤشرات الأداء الرئيسية (KPIs)</h3>
+                <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                    <li>نمو الزيارات العضوية والكلمات المتصدرة.</li>
+                    <li>معدل التحويل وإجمالي المبيعات.</li>
+                    <li>تكلفة اكتساب العميل ومتوسط الطلب.</li>
+                    <li>العائد على الإنفاق الإعلاني ومعدل الاحتفاظ بالعميل.</li>
+                    <li>نمو التفاعل ونسبة نمو المجتمع الرقمي.</li>
+                </ul>
+            </div>
+
+            <div class="glass-card p-6">
+                <h3 class="text-xl font-bold mb-4 text-turquoise">🤝 التزامات العميل</h3>
+                <ul class="space-y-2 text-sm opacity-80 list-disc list-inside">
+                    <li>توفير صلاحيات الوصول إلى الحسابات والمنصات اللازمة.</li>
+                    <li>اعتماد المحتوى خلال مدة لا تتجاوز (48) ساعة.</li>
+                    <li>توفير معلومات المنتجات والخدمات والعروض.</li>
+                    <li>الالتزام بسداد الميزانية الإعلانية مباشرة إلى المنصات.</li>
+                    <li>توفير أي بيانات إضافية مطلوبة لتنفيذ الخطة.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Highly Highlighted Pricing Section -->
+        <section id="pricing-section" class="reveal premium-pricing-container p-8 md:p-12">
+            <div class="text-center mb-10">
+                <span class="bg-turquoise/20 text-turquoise text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-widest">عرض الاستثمار المالي</span>
+                <h2 class="text-4xl font-black text-white mt-3">المقابل المالي والرسوم</h2>
+                <div class="w-24 h-1 bg-turquoise mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Card 1: Monthly Retainer -->
+                <div class="bg-black/50 backdrop-blur-md rounded-2xl p-8 border border-turquoise/30 flex flex-col justify-between hover:border-turquoise hover:shadow-[0_0_20px_rgba(0,206,209,0.2)] transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-gray-400 font-bold text-sm">رسوم الإدارة الثابتة</span>
+                            <span class="bg-turquoise/10 text-turquoise text-xs font-semibold px-2.5 py-1 rounded-md">شهرياً</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">رسوم الإدارة الشهرية</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">تغطي إدارة الـ SEO بالكامل، وصناعة وإدارة محتوى التواصل الاجتماعي والقصص والإنتاج، بالإضافة لتشغيل وتحسين الحملات الإعلانية الممولة.</p>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-white/5">
+                        <span class="text-4xl font-black text-turquoise font-mono">15,000</span>
+                        <span class="text-sm text-gray-400 mr-2">ريال سعودي / شهر</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Performance Incentive (Highest Highlight) -->
+                <div class="bg-gradient-to-b from-turquoise/10 to-transparent backdrop-blur-md rounded-2xl p-8 border-2 border-turquoise flex flex-col justify-between hover:shadow-[0_0_30px_rgba(0,206,209,0.3)] transition-all transform lg:-translate-y-4">
+                    <div class="relative">
+                        <div class="absolute -top-12 -left-4 bg-turquoise text-blue-950 font-black text-[10px] px-3 py-1 rounded-full uppercase tracking-wider">شراكة نمو حقيقية</div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-turquoise font-bold text-sm">حافز الأداء والنجاح</span>
+                            <span class="bg-turquoise/20 text-turquoise text-xs font-bold px-2.5 py-1 rounded-md">مستمر</span>
+                        </div>
+                        <h3 class="text-2xl font-black text-white mb-2">نسبة الأداء والمبيعات</h3>
+                        <p class="text-xs text-gray-200 leading-relaxed">لأننا نعمل كشركاء نجاح ونمو حقيقيين معكم، يتم ربط جزء من حافزنا بمعدل نمو مبيعاتكم عبر جميع القنوات الرقمية لتوافق الأهداف الاستراتيجية.</p>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-turquoise/20">
+                        <span class="text-5xl font-black text-white font-mono">1%</span>
+                        <span class="text-xs text-gray-300 mr-2">من إجمالي المبيعات الشهرية المحققة</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: Ad Budget Statement -->
+                <div class="bg-black/50 backdrop-blur-md rounded-2xl p-8 border border-red-500/30 flex flex-col justify-between hover:border-red-500 hover:shadow-[0_0_20px_rgba(239,68,68,0.15)] transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-red-400 font-bold text-sm">الميزانيات المستقلة</span>
+                            <span class="bg-red-500/10 text-red-400 text-xs font-semibold px-2.5 py-1 rounded-md">مباشر</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">ميزانيات الإعلانات الممولة</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">جميع الميزانيات المخصصة للحملات الإعلانية على المنصات يتم سدادها مباشرة من العميل للمنصات الإعلانية باستخدام بطاقات الدفع الخاصة به.</p>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-white/5">
+                        <span class="text-lg font-bold text-red-300">يتحملها العميل مستقلة</span>
+                        <div class="text-[10px] text-gray-500 mt-1">لا تدخل ضمن رسوم الإدارة الشهرية</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Differentiators & Important Notes -->
+        <section class="reveal grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="glass-card p-8">
+                <h3 class="text-xl font-bold mb-4 text-turquoise">ما الذي يميز هذه الشراكة؟</h3>
+                <p class="text-sm leading-relaxed opacity-80 font-light">
+                    لا يقتصر دورنا على تنفيذ مهام تسويقية منفصلة، بل نعمل كشريك نمو رقمي مسؤول عن بناء منظومة متكاملة تربط بين تحسين الظهور في محركات البحث، وصناعة محتوى يعزز ثقة العملاء، وإدارة حملات إعلانية قائمة على البيانات والتحليل المستمر. ونعتمد في جميع مراحل العمل على مؤشرات أداء واضحة وتقارير دورية وخطط تحسين مستمرة، بما يضمن تحقيق نتائج قابلة للقياس وتعظيم العائد على الاستثمار.
+                </p>
+            </div>
+
+            <div class="glass-card p-8 border-r-4 border-amber-500 bg-amber-500/5">
+                <h3 class="text-xl font-bold mb-4 text-amber-400">ملاحظات هامة</h3>
+                <ul class="space-y-3 text-sm opacity-90 list-disc list-inside font-light">
+                    <li>ميزانيات الإعلانات تدفع مباشرة إلى المنصات الإعلانية من قبل العميل.</li>
+                    <li>أي أعمال برمجية أو تطويرات تقنية خارج نطاق التحسينات التسويقية يتم تسعيرها بشكل منفصل.</li>
+                    <li>يشمل العرض الإدارة والتحسين والمتابعة المستمرة، ولا يشمل تكاليف الاشتراكات في الأدوات المدفوعة أو الخدمات الخارجية إلا إذا تم الاتفاق على ذلك.</li>
+                    <li>يتم احتساب نسبة 1% من إجمالي المبيعات الشهرية وفق تقارير منصات البيع أو أدوات القياس المتفق عليها بين الطرفين.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Conclusion -->
+        <section class="reveal glass-card p-8 text-center bg-gradient-to-l from-blue-950/20 to-turquoise/10 border border-turquoise/20">
+            <h3 class="text-2xl font-black text-white mb-4">ختامًا</h3>
+            <p class="text-lg opacity-90 leading-relaxed font-light max-w-4xl mx-auto mb-2">
+                نؤمن بأن النجاح الرقمي يتحقق من خلال التخطيط السليم، والتنفيذ الاحترافي، والتحسين المستمر المبني على البيانات. ونتطلع إلى أن تكون هذه الشراكة خطوة استراتيجية نحو تحقيق نمو مستدام، وتعزيز حضور علامتكم التجارية، وزيادة مبيعاتكم في السوق المستهدف.
+            </p>
+            <p class="text-turquoise font-semibold mt-4 text-lg">مع خالص التقدير والاحترام،</p>
+        </section>
+
+        <!-- CTA Action Button (WhatsApp) -->
+        <div class="reveal text-center py-10">
+            <a href="https://api.whatsapp.com/send/?phone=966552809979&text&type=phone_number&app_absent=0" target="_blank" class="btn-whatsapp inline-flex items-center gap-4 px-12 py-5 rounded-full text-white font-black text-xl">
+                <span>تواصل معنا عبر واتساب للمناقشة</span>
+                <span class="text-3xl">💬</span>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black/60 backdrop-blur-xl py-16 text-center border-t border-turquoise/20">
+        <div class="container mx-auto px-4">
+            <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Shera3 Logo" class="w-24 h-24 mx-auto mb-6 rounded-xl border border-turquoise/30">
+            <p class="text-2xl font-bold text-white mb-2">جميع الحقوق محفوظة لدى shera3 agency</p>
+            <p class="text-turquoise opacity-60 font-medium uppercase tracking-widest">Expert Digital Strategy 2026</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Reveal Activation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
